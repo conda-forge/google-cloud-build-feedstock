@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-build
-  version: "3.43.0"
+  version: "3.44.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_cloud_build-${{ version }}.tar.gz
-  sha256: 0336503e6f83587f7a315ec39a6e9ed3c3279e72b40a37f0ce3bf9eaf8e3ce00
+  sha256: 8c183105c9a14c6427a09b899ce02cfca4b097ef26e5053eb7af1c9bfa342a1e
 
 build:
   number: 0
